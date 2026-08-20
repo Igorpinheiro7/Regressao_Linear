@@ -58,3 +58,9 @@ Assimetria à Direita (Right-Skewed / Positive Skew): A maior parte dos imóveis
 Moda/Pico: O preço mais frequente (o pico do gráfico) está ligeiramente acima de 500 mil, por volta de 700 mil.
 
 <img width="595" height="726" alt="Image" src="https://github.com/user-attachments/assets/bc53925a-182f-4bb5-8a04-3396cecc59a2" />
+
+# Comparando os Modelos
+Esta comparação mostra que o modelo_1 é o que explica a maior proporção da variabilidade do preco_de_venda nos dados de treinamento.
+
+<img width="1046" height="490" alt="image" src="https://github.com/user-attachments/assets/72048792-d530-4067-835a-7e3e8ed4441e" />
+
