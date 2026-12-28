@@ -1,7 +1,5 @@
 # Regressao_Linear
 
-[SparkML_Unicamp.ipynb](/SparkML_Unicamp.ipynb)
-
 # Base_de_dados
 Utilizamos como inspiração a famosa base de dados [House Price do Kaggle](https://www.kaggle.com/code/ahmedmahmoud16/house-prices-regression). Fiz algumas transformações na base de dados apresentada neste projeto. a base de dados utilizada está dísponivel no repositório para download.
 
